@@ -1,0 +1,12 @@
+# Virtual environment (each person creates their own)
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Dataset (too large for GitHub - download separately)
+data/
+*.csv
+*.xlsx
